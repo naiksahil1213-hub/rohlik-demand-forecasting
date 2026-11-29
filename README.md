@@ -66,12 +66,19 @@ flowchart LR
 ## Business impact
 ![Business impact](docs/figures/business_impact.png)
 
-With the same safety-stock rule and the same service target, the better forecast needs less stock **and** stocks out less
-often, at every target level. At 95%: overstock 68.0% → 45.0% of demand, stock-outs 7.1% → 6.7% of product-days.
+With the same safety-stock rule and the same service target, the better forecast needs 9–15% less stock and leaves
+33–36% less overstock at every target level, and it stocks out less often from a 90% target upwards (at 80–85% about
+equally often). At 95%: overstock 68.0% → 45.0% of demand, stock-outs 7.1% → 6.7% of product-days.
+
+## Interactive dashboard
+**[Open the dashboard](https://claude.ai/artifact/PbHqxaNgJUYpuYjt8Smr4s)**: key figures, demand patterns, model
+accuracy and stock impact, filterable by warehouse. Its tables are in [`dashboard/data/`](dashboard/data/) and are rebuilt
+from the project results with `python scripts/make_dashboard_data.py` (see [`dashboard/README.md`](dashboard/README.md)).
 
 ## Repository structure
 ```
 ├── data/                  raw and processed data (not committed; see data/README.md)
+├── dashboard/data/        summary tables behind the interactive dashboard
 ├── docs/
 │   ├── PROJECT_CHARTER.md     question, objectives, hypotheses, split
 │   ├── SOLUTION_DESIGN.md     model selection, architecture, metrics, experiment plan (T7)
@@ -82,7 +89,7 @@ often, at every target level. At 95%: overstock 68.0% → 45.0% of demand, stock
 ├── notebooks/
 │   └── 00_full_analysis.ipynb   the complete CRISP-DM analysis, step by step (start here)
 ├── results/               experiment log, forecasts, scores (produced by src/train.py)
-├── scripts/               data download, figure generation
+├── scripts/               data download, figures, dashboard tables
 ├── src/                   data_prep · features · baselines · metrics · models · train · business_impact
 └── tests/                 metric and simulation tests
 ```
@@ -95,6 +102,7 @@ python -m src.data_prep           # clean table
 python -m src.features            # feature table
 python -m src.train               # all experiments + final test (~1 hour)
 python scripts/make_figures.py    # figures in docs/figures
+python scripts/make_dashboard_data.py  # dashboard tables in dashboard/data
 python -m pytest -q               # tests
 ```
 Fixed random seeds: re-running gives the same numbers.
