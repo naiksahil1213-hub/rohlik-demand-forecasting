@@ -1,0 +1,27 @@
+column,file,scale,operators,value range,dtype,nulls,meaning
+unique_id,sales_train,Nominal,"=, ≠","5,390 distinct",int64,0,ID of one product in one warehouse (a series)
+date,sales_train,Interval,"=, ≠, <, >, +, −",2020-08-01 – 2024-06-02,datetime64[us],0,Day of the record
+warehouse,sales_train,Nominal,"=, ≠",7 distinct,str,0,Warehouse name
+total_orders,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷","458.00 – 18,475.00",float64,52,Customer orders at the warehouse that day
+sales,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷","0.00 – 26,316.19",float64,52,TARGET: units (or kg) sold that day
+sell_price_main,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷","0.02 – 21,682.99",float64,0,Selling price
+availability,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.01 – 1.00,float64,0,Share of the day the product was in stock (0–1)
+type_0_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",-20.95 – 0.99,float64,0,Discount of type 0 (share of price)
+type_1_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.00 – 0.50,float64,0,Discount of type 1 (share of price)
+type_2_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.00 – 0.76,float64,0,Discount of type 2 (share of price)
+type_3_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.00 – 0.25,float64,0,Discount of type 3 (share of price)
+type_4_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",-0.05 – 0.45,float64,0,Discount of type 4 (share of price)
+type_5_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.00 – 0.67,float64,0,Discount of type 5 (share of price)
+type_6_discount,sales_train,Ratio,"=, ≠, <, >, +, −, ×, ÷",-0.80 – 0.90,float64,0,Discount of type 6 (share of price)
+product_unique_id,inventory,Nominal,"=, ≠","2,670 distinct",int64,0,Product ID across warehouses
+name,inventory,Nominal,"=, ≠","2,670 distinct",str,0,Product name (anonymised)
+L1_category_name_en,inventory,Nominal,"=, ≠",3 distinct,str,0,Category level 1
+L2_category_name_en,inventory,Nominal,"=, ≠",47 distinct,str,0,Category level 2
+L3_category_name_en,inventory,Nominal,"=, ≠",177 distinct,str,0,Category level 3
+L4_category_name_en,inventory,Nominal,"=, ≠",68 distinct,str,0,Category level 4
+holiday_name,calendar,Nominal,"=, ≠",37 distinct,str,22086,Name of the public holiday
+holiday,calendar,Nominal,"=, ≠",2 distinct,int64,0,1 = public holiday
+shops_closed,calendar,Nominal,"=, ≠",2 distinct,int64,0,1 = shops closed
+winter_school_holidays,calendar,Nominal,"=, ≠",2 distinct,int64,0,1 = winter school holidays
+school_holidays,calendar,Nominal,"=, ≠",2 distinct,int64,0,1 = school holidays
+weight,test_weights,Ratio,"=, ≠, <, >, +, −, ×, ÷",0.04 – 73.28,float64,0,Kaggle's importance weight of the series

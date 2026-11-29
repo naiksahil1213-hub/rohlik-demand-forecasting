@@ -1,0 +1,11 @@
+id,question,model,target,train_start,n_features,val_wmae,val_bias,rounds,fit_seconds
+E1,baseline,seasonal_naive,-,-,0,38.75593916248716,-0.058369795390601074,,0
+E1,baseline,weekday_mean_4w,-,-,0,33.064642331316755,-0.040018382973697766,,0
+E2a,algorithm comparison,random_forest,log,2022-05-06,30,24.40624908619393,-0.1289032711037875,,261
+E2b,algorithm comparison,xgboost,log,2022-05-06,30,21.56027982208725,-0.06930944395128563,2479.0,466
+E2c,algorithm comparison,lightgbm,log,2022-05-06,30,21.604712790341498,-0.0757500437520075,1251.0,145
+E3a,loss: raw sales + Tweedie,lightgbm,raw_tweedie,2022-05-06,30,21.190100557905286,-0.017688200122592913,592.0,100
+E3b,loss: raw sales + Tweedie,xgboost,raw_tweedie,2022-05-06,30,21.29783908858236,-0.016355694035746007,831.0,192
+E4,longer history (3 years),lightgbm,raw_tweedie,2021-05-06,30,20.856763742905983,-0.015288146852487463,967.0,176
+E5a,without price and discount,lightgbm,raw_tweedie,2022-05-06,27,29.31262733323826,-0.027997247871554262,163.0,39
+E5b,without total_orders,lightgbm,raw_tweedie,2022-05-06,29,21.60364650555727,-0.0701042136767457,683.0,97
