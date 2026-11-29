@@ -1,0 +1,41 @@
+warehouse,model,wmae,bias_pct,vs_baseline_pct
+All,LightGBM,19.43,-2.1,39.1
+All,XGBoost,20.02,-2.4,37.3
+All,Random Forest,22.13,-9.7,30.7
+All,Weekday mean 4w,31.93,-0.7,0.0
+All,Seasonal naive,37.45,1.6,-17.3
+Brno_1,LightGBM,22.83,-3.8,45.5
+Brno_1,XGBoost,23.76,-4.0,43.2
+Brno_1,Random Forest,26.58,-16.2,36.5
+Brno_1,Weekday mean 4w,41.86,1.9,0.0
+Brno_1,Seasonal naive,49.1,4.5,-17.3
+Budapest_1,LightGBM,18.71,-0.5,25.6
+Budapest_1,XGBoost,18.83,0.5,25.1
+Budapest_1,Random Forest,19.91,-6.6,20.8
+Budapest_1,Weekday mean 4w,25.13,-1.5,0.0
+Budapest_1,Seasonal naive,30.56,-0.4,-21.6
+Frankfurt_1,LightGBM,13.28,0.3,8.1
+Frankfurt_1,XGBoost,13.3,0.4,8.0
+Frankfurt_1,Random Forest,13.19,-10.5,8.7
+Frankfurt_1,Weekday mean 4w,14.45,-7.2,0.0
+Frankfurt_1,Seasonal naive,16.71,-8.5,-15.6
+Munich_1,LightGBM,27.36,-5.3,24.9
+Munich_1,XGBoost,27.69,-6.0,24.0
+Munich_1,Random Forest,30.44,-13.7,16.4
+Munich_1,Weekday mean 4w,36.42,-2.5,0.0
+Munich_1,Seasonal naive,40.67,-5.2,-11.6
+Prague_1,LightGBM,21.75,0.3,44.8
+Prague_1,XGBoost,22.73,-1.4,42.3
+Prague_1,Random Forest,25.36,-7.8,35.6
+Prague_1,Weekday mean 4w,39.37,-0.5,0.0
+Prague_1,Seasonal naive,47.07,3.3,-19.6
+Prague_2,LightGBM,13.28,-3.6,46.3
+Prague_2,XGBoost,13.85,-4.2,44.1
+Prague_2,Random Forest,15.99,-8.5,35.4
+Prague_2,Weekday mean 4w,24.75,-1.0,0.0
+Prague_2,Seasonal naive,28.38,2.1,-14.6
+Prague_3,LightGBM,12.67,-1.9,43.8
+Prague_3,XGBoost,13.05,-1.1,42.1
+Prague_3,Random Forest,14.74,-3.9,34.6
+Prague_3,Weekday mean 4w,22.53,-1.4,0.0
+Prague_3,Seasonal naive,26.43,2.3,-17.3

@@ -1,0 +1,25 @@
+warehouse,category,overstock_base_pct,overstock_lgbm_pct,overstock_reduction_pct
+All,Bakery,49.6,37.8,23.7
+All,Fruit and vegetable,79.2,48.5,38.7
+All,Meat and fish,106.1,69.9,34.2
+Brno_1,Bakery,47.6,35.1,26.2
+Brno_1,Fruit and vegetable,92.0,49.8,45.8
+Brno_1,Meat and fish,134.5,83.2,38.2
+Budapest_1,Bakery,58.3,37.5,35.7
+Budapest_1,Fruit and vegetable,71.2,59.3,16.7
+Budapest_1,Meat and fish,85.3,64.8,24.0
+Frankfurt_1,Bakery,82.4,63.3,23.2
+Frankfurt_1,Fruit and vegetable,59.7,58.4,2.1
+Frankfurt_1,Meat and fish,79.0,63.1,20.2
+Munich_1,Bakery,81.8,52.9,35.4
+Munich_1,Fruit and vegetable,68.7,47.3,31.1
+Munich_1,Meat and fish,69.6,48.7,30.0
+Prague_1,Bakery,46.1,39.3,14.7
+Prague_1,Fruit and vegetable,80.1,45.1,43.7
+Prague_1,Meat and fish,112.5,71.9,36.1
+Prague_2,Bakery,43.2,35.6,17.5
+Prague_2,Fruit and vegetable,80.4,44.4,44.7
+Prague_2,Meat and fish,111.9,71.5,36.1
+Prague_3,Bakery,42.3,33.5,21.0
+Prague_3,Fruit and vegetable,81.1,45.3,44.1
+Prague_3,Meat and fish,103.0,64.9,37.0

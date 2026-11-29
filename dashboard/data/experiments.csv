@@ -1,0 +1,11 @@
+id,label,question,model,target,val_wmae,val_bias_pct
+E1,E1 · Seasonal naive,baseline,Seasonal naive,-,38.76,-5.8
+E1,E1 · Weekday mean 4w,baseline,Weekday mean 4w,-,33.06,-4.0
+E2a,E2a · Random Forest,algorithm comparison,Random Forest,log,24.41,-12.9
+E2b,E2b · XGBoost,algorithm comparison,XGBoost,log,21.56,-6.9
+E2c,E2c · LightGBM,algorithm comparison,LightGBM,log,21.6,-7.6
+E3a,E3a · LightGBM,loss: raw sales + Tweedie,LightGBM,raw_tweedie,21.19,-1.8
+E3b,E3b · XGBoost,loss: raw sales + Tweedie,XGBoost,raw_tweedie,21.3,-1.6
+E4,E4 · LightGBM,longer history (3 years),LightGBM,raw_tweedie,20.86,-1.5
+E5a,E5a · LightGBM,without price and discount,LightGBM,raw_tweedie,29.31,-2.8
+E5b,E5b · LightGBM,without total_orders,LightGBM,raw_tweedie,21.6,-7.0

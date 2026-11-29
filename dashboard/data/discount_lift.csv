@@ -1,0 +1,21 @@
+category,discount,lift,rows
+All,0–10%,0.98,143555
+All,10–20%,1.09,254862
+All,20–30%,1.72,103403
+All,30–50%,2.07,70310
+All,>50%,1.32,13344
+Bakery,0–10%,0.96,31514
+Bakery,10–20%,1.08,155137
+Bakery,20–30%,1.5,20714
+Bakery,30–50%,1.03,8604
+Bakery,>50%,0.97,5679
+Fruit and vegetable,0–10%,1.05,49818
+Fruit and vegetable,10–20%,1.15,62947
+Fruit and vegetable,20–30%,2.26,54529
+Fruit and vegetable,30–50%,3.08,44781
+Fruit and vegetable,>50%,3.93,5036
+Meat and fish,0–10%,0.93,62223
+Meat and fish,10–20%,1.0,36778
+Meat and fish,20–30%,1.05,28160
+Meat and fish,30–50%,1.0,16925
+Meat and fish,>50%,0.96,2629
